@@ -1,0 +1,12 @@
+1 /K9 Harness /1300 /24 /Harnesses
+2 /DoodleBone /1500 /16 /Harnesses
+3 /Plush /3600 /33 /Toys
+4 /Rubber Chicken /1100 /47 /Toys
+5 /Metal Small Cage /5500 /10 /Cages
+6 /Metal Large Cage /8500 /8 /Cages
+7 /Bubble UP /900 /34 /Grooming Products
+8 /Organic Grooming /1600 /16 /Grooming Products
+9 /Translucent Collar /1500 /27 /Collars
+10 /Adjustable Collar /1400 /34 /Collars
+11 /Classic Pet /2450 /28 /Food
+12 /Authority /2350 /45 /Food
